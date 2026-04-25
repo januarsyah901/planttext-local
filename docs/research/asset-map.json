@@ -1,0 +1,241 @@
+{
+  "images": [
+    {
+      "src": "https://gayabaru-desa.com/kabBusel.svg",
+      "dest": "/images/kabBusel.svg",
+      "alt": "Logo Desa Gaya Baru"
+    },
+    {
+      "src": "https://unpkg.com/leaflet@1.7.1/dist/images/marker-shadow.png",
+      "dest": "/images/marker-shadow.png",
+      "alt": ""
+    },
+    {
+      "src": "https://unpkg.com/leaflet@1.7.1/dist/images/marker-icon.png",
+      "dest": "/images/marker-icon.png",
+      "alt": "Marker"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_9480_75bae6fd13.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF9480.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_6657_8069511365.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF6657.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_7483_b9a37f0192.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF7483.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_9500_f18e463e71.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF9500.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_9173_99259518bb.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF9173.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_8267_d86efd476c.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF8267.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_8034_66c987a033.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF8034.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_9861_a88f763d74.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF9861.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_6808_a6c7ac0ef6.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF6808.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5484_8ab55d888e.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF5484.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5606_faa94b7ba0.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF5606.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4915_9387c167d7.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF4915.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4767_723a877a79.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF4767.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4229_d984a2925c.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF4229.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5038_ebc44c6174.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF5038.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5195_1d0125811f.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF5195.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4271_ce716bd983.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF4271.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4830_fa64359962.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF4830.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0984_2288539890.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF0984.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_1102_718fe5b0c7.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF1102.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_1355_18f740f373.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF1355.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0913_6cac4efa4c.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF0913.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FMG_8087_35b461c96a.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "_MG_8087.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FMG_8196_e3e33f43e8.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "_MG_8196.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0753_6fe018fe48.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF0753.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0395_95a3e4f6d6.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF0395.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0721_e6dccc828c.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF0721.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0264_108f62c262.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF0264.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_9298_cbb51b7b97.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF9298.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5914_109d72f1ca.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF5914.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_7437_151075dc15.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF7437.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5314_bd2d5af2ea.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF5314.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4915_5022ebfed1.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF4915.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5125_8a46747f29.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF5125.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5038_b2b3da7879.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF5038.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4027_bd7489576b.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF4027.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4124_1ee638d340.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF4124.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0489_e272cfdee5.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF0489.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0396_307c788857.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF0396.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0799_192f10d80f.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF0799.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_7810_1e9f3d23d9.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF7810.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_8340_bbc551e538.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF8340.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_9622_b5ef62bfe2.JPG&w=3840&q=75",
+      "dest": "/images/image",
+      "alt": "DSCF9622.JPG"
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=%2FwhatsApp.webp&w=64&q=75",
+      "dest": "/images/image",
+      "alt": "Kontak Kami Melalui WhatsApp"
+    }
+  ],
+  "errors": [],
+  "downloadDate": "2026-03-31T15:40:09.861Z"
+}

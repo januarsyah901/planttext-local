@@ -1,0 +1,29 @@
+{
+  "extractedAt": "2026-03-31T23:27:25.607Z",
+  "pages": [
+    {
+      "name": "home",
+      "title": "Website Resmi Desa Gaya Baru",
+      "sections": 5,
+      "images": 50
+    },
+    {
+      "name": "profil",
+      "title": "Website Resmi Desa Gaya Baru",
+      "sections": 0,
+      "images": 4
+    },
+    {
+      "name": "infografis",
+      "title": "Infografis - Website Resmi Desa Gaya Baru",
+      "sections": 7,
+      "images": 4
+    },
+    {
+      "name": "galeri",
+      "title": "Galeri - Website Resmi Desa Gaya Baru",
+      "sections": 1,
+      "images": 16
+    }
+  ]
+}

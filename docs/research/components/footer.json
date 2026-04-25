@@ -1,0 +1,178 @@
+{
+  "selector": "footer",
+  "dimensions": {
+    "width": 1440,
+    "height": 373
+  },
+  "styles": {
+    "display": "block",
+    "position": "static",
+    "backgroundColor": "oklch(0.391 0.09 240.876)",
+    "backgroundImage": "none",
+    "padding": "0px",
+    "margin": "0px",
+    "zIndex": "auto"
+  },
+  "texts": [
+    {
+      "tag": "h3",
+      "text": "Pemerintah Desa Gaya Baru",
+      "styles": {
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "p",
+      "text": "Desa Gaya Baru, Kecamatan LapandewaKabupaten Buton Selatan, Sulawesi Tenggara, 93753",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "Hind, \"Hind Fallback\""
+      }
+    },
+    {
+      "tag": "h3",
+      "text": "Hubungi Kami",
+      "styles": {
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "0813-2364-2950",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "span",
+      "text": "0813-2364-2950",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "Hind, \"Hind Fallback\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "info@desagayabaru.id",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "span",
+      "text": "info@desagayabaru.id",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "Hind, \"Hind Fallback\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "h3",
+      "text": "Kontak Penting",
+      "styles": {
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "Sukman/Kepala Desa Gaya Baru",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "Hind, \"Hind Fallback\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "Fara/Sekretaris Desa Gaya Baru",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "Hind, \"Hind Fallback\""
+      }
+    },
+    {
+      "tag": "p",
+      "text": "© 2026 Pemerintah Desa Gaya Baru. Powered by KKN-PPM UGM Cahea Busel 2025.",
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "color": "oklch(0.869 0.022 252.894)",
+        "fontFamily": "Hind, \"Hind Fallback\""
+      }
+    }
+  ],
+  "images": [
+    {
+      "src": "https://gayabaru-desa.com/kabBusel.svg",
+      "alt": "Logo Desa Gaya Baru",
+      "width": 699,
+      "height": 720
+    }
+  ],
+  "classes": "bg-sky-900 text-slate-300",
+  "childCount": 1
+}

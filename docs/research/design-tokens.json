@@ -1,0 +1,77 @@
+{
+  "fonts": {
+    "h1": {
+      "fontFamily": "Hind, \"Hind Fallback\"",
+      "fontSize": "24px",
+      "fontWeight": "500",
+      "lineHeight": "32px",
+      "letterSpacing": "normal"
+    },
+    "h2": {
+      "fontFamily": "Montserrat, \"Montserrat Fallback\"",
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "lineHeight": "28px",
+      "letterSpacing": "-0.5px"
+    },
+    "h3": {
+      "fontFamily": "Montserrat, \"Montserrat Fallback\"",
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "lineHeight": "28px",
+      "letterSpacing": "normal"
+    },
+    "p": {
+      "fontFamily": "Montserrat, \"Montserrat Fallback\"",
+      "fontSize": "48px",
+      "fontWeight": "700",
+      "lineHeight": "48px",
+      "letterSpacing": "normal"
+    },
+    "button": {
+      "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "a": {
+      "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    },
+    "body": {
+      "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal"
+    }
+  },
+  "colors": [
+    "rgb(0, 0, 0)",
+    "oklch(0.141 0.005 285.823)",
+    "oklch(1 0 0)",
+    "rgb(255, 255, 255)",
+    "oklch(0.967 0.003 264.542)",
+    "oklch(0.865 0.127 207.078)",
+    "oklab(0 0 0 / 0.3)",
+    "oklch(0.443 0.11 240.79)",
+    "oklch(0.373 0.034 259.733)",
+    "oklch(0.977 0.013 236.62)",
+    "rgb(221, 221, 221)",
+    "rgb(51, 51, 51)",
+    "rgba(255, 255, 255, 0.8)",
+    "rgb(0, 120, 168)",
+    "oklch(0.928 0.006 264.531)",
+    "rgb(0, 122, 255)",
+    "oklch(0.723 0.219 149.579)",
+    "oklch(0.869 0.022 252.894)",
+    "oklch(0.391 0.09 240.876)",
+    "oklch(0.704 0.04 256.788)"
+  ],
+  "googleFonts": [],
+  "extractedAt": "2026-03-31T15:40:36.684Z"
+}

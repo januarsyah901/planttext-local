@@ -1,0 +1,31 @@
+{
+  "selector": "section:nth-of-type(3)",
+  "dimensions": {
+    "width": 1440,
+    "height": 909
+  },
+  "styles": {
+    "display": "block",
+    "position": "static",
+    "backgroundColor": "oklch(0.977 0.013 236.62)",
+    "backgroundImage": "none",
+    "padding": "80px 0px",
+    "margin": "0px",
+    "zIndex": "auto"
+  },
+  "texts": [
+    {
+      "tag": "h2",
+      "text": "Video Profil Desa Gaya Baru",
+      "styles": {
+        "fontSize": "36px",
+        "fontWeight": "700",
+        "color": "oklch(0.443 0.11 240.79)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    }
+  ],
+  "images": [],
+  "classes": "py-16 md:py-20 bg-sky-50",
+  "childCount": 1
+}

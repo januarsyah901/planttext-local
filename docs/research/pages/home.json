@@ -1,0 +1,409 @@
+{
+  "url": "https://gayabaru-desa.com/",
+  "title": "Website Resmi Desa Gaya Baru",
+  "sections": [
+    {
+      "index": 0,
+      "selector": "section.relative",
+      "tag": "section",
+      "classes": "relative h-[60vh] md:h-[90vh] flex items-center",
+      "id": "",
+      "height": 810,
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "hasBackgroundImage": true
+    },
+    {
+      "index": 1,
+      "selector": "section.my-16",
+      "tag": "section",
+      "classes": "my-16 md:my-24",
+      "id": "",
+      "height": 665,
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "hasBackgroundImage": false
+    },
+    {
+      "index": 2,
+      "selector": "section.py-16",
+      "tag": "section",
+      "classes": "py-16 md:py-20 bg-sky-50",
+      "id": "",
+      "height": 909,
+      "backgroundColor": "oklch(0.977 0.013 236.62)",
+      "hasBackgroundImage": false
+    },
+    {
+      "index": 3,
+      "selector": "section.py-16",
+      "tag": "section",
+      "classes": "py-16 md:py-20 bg-sky-50",
+      "id": "",
+      "height": 761,
+      "backgroundColor": "oklch(0.977 0.013 236.62)",
+      "hasBackgroundImage": false
+    },
+    {
+      "index": 4,
+      "selector": "section.py-16",
+      "tag": "section",
+      "classes": "py-16 md:py-20 bg-sky-50",
+      "id": "",
+      "height": 841,
+      "backgroundColor": "oklch(0.977 0.013 236.62)",
+      "hasBackgroundImage": false
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Selamat Datang di",
+      "fontSize": "48px",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "h1",
+      "text": "Deskripsi Desa Gaya Baru",
+      "fontSize": "36px",
+      "color": "oklch(0.443 0.11 240.79)"
+    },
+    {
+      "tag": "h2",
+      "text": "Video Profil Desa Gaya Baru",
+      "fontSize": "36px",
+      "color": "oklch(0.443 0.11 240.79)"
+    },
+    {
+      "tag": "h2",
+      "text": "Peta Desa Gaya Baru",
+      "fontSize": "36px",
+      "color": "oklch(0.443 0.11 240.79)"
+    },
+    {
+      "tag": "h2",
+      "text": "Galeri Foto",
+      "fontSize": "36px",
+      "color": "oklch(0.443 0.11 240.79)"
+    },
+    {
+      "tag": "h3",
+      "text": "Pemerintah Desa Gaya Baru",
+      "fontSize": "20px",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "h3",
+      "text": "Hubungi Kami",
+      "fontSize": "20px",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "h3",
+      "text": "Kontak Penting",
+      "fontSize": "20px",
+      "color": "rgb(255, 255, 255)"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://gayabaru-desa.com/kabBusel.svg",
+      "alt": "Logo Kabupaten Buton Selatan",
+      "width": 699,
+      "height": 720
+    },
+    {
+      "src": "https://gayabaru-desa.com/kabBusel.svg",
+      "alt": "Logo Kabupaten Buton Selatan",
+      "width": 699,
+      "height": 720
+    },
+    {
+      "src": "https://gayabaru-desa.com/kabBusel.svg",
+      "alt": "Logo Kabupaten Buton Selatan",
+      "width": 699,
+      "height": 720
+    },
+    {
+      "src": "https://b.tile.openstreetmap.org/16/55116/33799.png",
+      "alt": "",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "src": "https://c.tile.openstreetmap.org/16/55116/33800.png",
+      "alt": "",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "src": "https://a.tile.openstreetmap.org/16/55115/33799.png",
+      "alt": "",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "src": "https://c.tile.openstreetmap.org/16/55117/33799.png",
+      "alt": "",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "src": "https://b.tile.openstreetmap.org/16/55115/33800.png",
+      "alt": "",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "src": "https://a.tile.openstreetmap.org/16/55117/33800.png",
+      "alt": "",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "src": "https://c.tile.openstreetmap.org/16/55114/33799.png",
+      "alt": "",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "src": "https://a.tile.openstreetmap.org/16/55118/33799.png",
+      "alt": "",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "src": "https://a.tile.openstreetmap.org/16/55114/33800.png",
+      "alt": "",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "src": "https://b.tile.openstreetmap.org/16/55118/33800.png",
+      "alt": "",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "src": "https://unpkg.com/leaflet@1.7.1/dist/images/marker-shadow.png",
+      "alt": "",
+      "width": 41,
+      "height": 41
+    },
+    {
+      "src": "https://unpkg.com/leaflet@1.7.1/dist/images/marker-shadow.png",
+      "alt": "",
+      "width": 41,
+      "height": 41
+    },
+    {
+      "src": "https://unpkg.com/leaflet@1.7.1/dist/images/marker-shadow.png",
+      "alt": "",
+      "width": 41,
+      "height": 41
+    },
+    {
+      "src": "https://unpkg.com/leaflet@1.7.1/dist/images/marker-shadow.png",
+      "alt": "",
+      "width": 41,
+      "height": 41
+    },
+    {
+      "src": "https://unpkg.com/leaflet@1.7.1/dist/images/marker-icon.png",
+      "alt": "Marker",
+      "width": 25,
+      "height": 41
+    },
+    {
+      "src": "https://unpkg.com/leaflet@1.7.1/dist/images/marker-icon.png",
+      "alt": "Marker",
+      "width": 25,
+      "height": 41
+    },
+    {
+      "src": "https://unpkg.com/leaflet@1.7.1/dist/images/marker-icon.png",
+      "alt": "Marker",
+      "width": 25,
+      "height": 41
+    },
+    {
+      "src": "https://unpkg.com/leaflet@1.7.1/dist/images/marker-icon.png",
+      "alt": "Marker",
+      "width": 25,
+      "height": 41
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_8340_bbc551e538.JPG&w=3840&q=75",
+      "alt": "DSCF8340.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_9622_b5ef62bfe2.JPG&w=3840&q=75",
+      "alt": "DSCF9622.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_9480_75bae6fd13.JPG&w=3840&q=75",
+      "alt": "DSCF9480.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_6657_8069511365.JPG&w=3840&q=75",
+      "alt": "DSCF6657.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_7483_b9a37f0192.JPG&w=3840&q=75",
+      "alt": "DSCF7483.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_9500_f18e463e71.JPG&w=3840&q=75",
+      "alt": "DSCF9500.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_9173_99259518bb.JPG&w=3840&q=75",
+      "alt": "DSCF9173.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_8267_d86efd476c.JPG&w=3840&q=75",
+      "alt": "DSCF8267.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_8034_66c987a033.JPG&w=3840&q=75",
+      "alt": "DSCF8034.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_9861_a88f763d74.JPG&w=3840&q=75",
+      "alt": "DSCF9861.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_6808_a6c7ac0ef6.JPG&w=3840&q=75",
+      "alt": "DSCF6808.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5484_8ab55d888e.JPG&w=3840&q=75",
+      "alt": "DSCF5484.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5606_faa94b7ba0.JPG&w=3840&q=75",
+      "alt": "DSCF5606.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4915_9387c167d7.JPG&w=3840&q=75",
+      "alt": "DSCF4915.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4767_723a877a79.JPG&w=3840&q=75",
+      "alt": "DSCF4767.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4229_d984a2925c.JPG&w=3840&q=75",
+      "alt": "DSCF4229.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5038_ebc44c6174.JPG&w=3840&q=75",
+      "alt": "DSCF5038.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_5195_1d0125811f.JPG&w=3840&q=75",
+      "alt": "DSCF5195.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4271_ce716bd983.JPG&w=3840&q=75",
+      "alt": "DSCF4271.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_4830_fa64359962.JPG&w=3840&q=75",
+      "alt": "DSCF4830.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0984_2288539890.JPG&w=3840&q=75",
+      "alt": "DSCF0984.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_1102_718fe5b0c7.JPG&w=3840&q=75",
+      "alt": "DSCF1102.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_1355_18f740f373.JPG&w=3840&q=75",
+      "alt": "DSCF1355.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0913_6cac4efa4c.JPG&w=3840&q=75",
+      "alt": "DSCF0913.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FMG_8087_35b461c96a.JPG&w=3840&q=75",
+      "alt": "_MG_8087.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FMG_8196_e3e33f43e8.JPG&w=3840&q=75",
+      "alt": "_MG_8196.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0753_6fe018fe48.JPG&w=3840&q=75",
+      "alt": "DSCF0753.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0395_95a3e4f6d6.JPG&w=3840&q=75",
+      "alt": "DSCF0395.JPG",
+      "width": 561,
+      "height": 500
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=https%3A%2F%2Fbeautiful-friend-e3b66d0581.media.strapiapp.com%2FDSCF_0721_e6dccc828c.JPG&w=3840&q=75",
+      "alt": "DSCF0721.JPG",
+      "width": 561,
+      "height": 500
+    }
+  ],
+  "textContentPreview": "Desa Gaya Baru\nKabupaten Buton Selatan\nHome\nProfil Desa\nInfografis\nBerita\nGaleri\nSelamat Datang di\n\nWebsite Resmi\nDesa Gaya Baru\n\nDeskripsi Desa Gaya Baru\n\nDesa Gaya Baru, yang berada di Kecamatan Lapandewa, Kabupaten Buton Selatan, Sulawesi Tenggara, terletak pada ketinggian 50 meter di atas permukaan laut dengan luas sekitar 8,27 km². Desa ini berjarak 60 km dari ibu kota Kabupaten Buton Selatan, yang dapat ditempuh melalui jalur darat selama sekitar 100 menit atau melalui jalur laut selama kurang lebih 90 menit. Dengan kerja keras dan semangat yang tinggi dari Pemerintah Desa bersama seluruh masyarakat, serta dukungan dari Pemerintah Kabupaten Buton Selatan, Desa Gaya Baru telah ditetapkan sebagai Desa Wisata berdasarkan Surat Keputusan Bupati Buton Selatan Nomor 464 tahun 2021. Penetapan ini membuat fokus utama dalam pengembangan dan pembangunan desa diarahkan pada sektor pariwisata, yang dibangun oleh masyarakat, dikelola oleh masyarakat, dan hasilnya pun diperuntukkan bagi masyarakat. Pemerintah desa dan masyarakat bekerja sama melalui Bumdes yang berkolaborasi dengan Pokdarwis serta mitra lainnya, seperti ibu-ibu PKK yang mengelola kuliner, kelompok nelayan, ibu-ibu dasa wisma, dan karang taruna, dengan masing-masing memiliki peran dalam pengelolaan pariwisata.\n\n\n\n\nDesa Wisata Gaya Baru memiliki keunikan dan keunggulan dalam budaya gotong royong yang masih terjaga hingga saat ini. Seluruh potensi wisata dikelola bersama oleh masyarakat melalui semangat gotong royong, baik dalam pembangunan maupun pelaksanaannya. Budaya gotong royong ini tidak hanya diterapkan untuk kepentingan desa, tetapi juga berlaku dalam kegiatan pribadi masyarakat, seperti membangun rumah atau melaksanakan pesta pernikahan. Budaya gotong royong sangat terasa kuat di desa.\n\nVideo Profil Desa Gaya Baru\nPeta Desa Gaya Baru\n+\n−\n Leaflet | © OpenStreetMap\nGaleri Foto\nLihat Foto Lebih Banyak\nPemerintah Desa Gaya Baru\n\nDesa Gaya Baru, Kecamatan Lapandewa\nKabupaten Buton Selatan, Sulawesi Tenggara, 93753\n\nHubungi Kami\n0813-2364-2950\ninfo@desagayabaru.id\nKontak Penting\nSukman/Kepala Desa Gaya Baru\nFara/Sekretaris Desa Gaya Baru\n\n© 2026 Pemerintah Desa Gaya Baru. Powered by KKN-PPM UGM Cahea Busel 2025."
+}

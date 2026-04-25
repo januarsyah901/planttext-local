@@ -1,0 +1,234 @@
+{
+  "selector": "header",
+  "dimensions": {
+    "width": 1440,
+    "height": 96
+  },
+  "styles": {
+    "display": "block",
+    "position": "sticky",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "linear-gradient(to right, oklch(0.789 0.154 211.53) 0px, oklch(0.588 0.158 241.966) 15%, oklch(0.443 0.11 240.79) 100%)",
+    "padding": "0px",
+    "margin": "0px",
+    "zIndex": "50"
+  },
+  "texts": [
+    {
+      "tag": "a",
+      "text": "Desa Gaya BaruKabupaten Buton Selatan",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "span",
+      "text": "Desa Gaya Baru",
+      "styles": {
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "span",
+      "text": "Kabupaten Buton Selatan",
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Hind, \"Hind Fallback\""
+      }
+    },
+    {
+      "tag": "li",
+      "text": "Home",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "Home",
+      "styles": {
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "span",
+      "text": "",
+      "styles": {
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "li",
+      "text": "Profil Desa",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "Profil Desa",
+      "styles": {
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "span",
+      "text": "",
+      "styles": {
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "li",
+      "text": "Infografis",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "Infografis",
+      "styles": {
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "span",
+      "text": "",
+      "styles": {
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "li",
+      "text": "Berita",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "Berita",
+      "styles": {
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "span",
+      "text": "",
+      "styles": {
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "li",
+      "text": "Galeri",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "a",
+      "text": "Galeri",
+      "styles": {
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "span",
+      "text": "",
+      "styles": {
+        "fontSize": "18px",
+        "fontWeight": "700",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    },
+    {
+      "tag": "button",
+      "text": "Buka menu utama",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    },
+    {
+      "tag": "span",
+      "text": "Buka menu utama",
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "oklch(0.967 0.003 264.542)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      }
+    }
+  ],
+  "images": [
+    {
+      "src": "https://gayabaru-desa.com/kabBusel.svg",
+      "alt": "Logo Kabupaten Buton Selatan",
+      "width": 699,
+      "height": 720
+    },
+    {
+      "src": "https://gayabaru-desa.com/kabBusel.svg",
+      "alt": "Logo Kabupaten Buton Selatan",
+      "width": 699,
+      "height": 720
+    }
+  ],
+  "classes": "bg-gradient-to-r from-cyan-400 via-sky-600 via-15% to-sky-800 text-white shadow-lg sticky top-0 z-50 backdrop-blur-sm",
+  "childCount": 1
+}

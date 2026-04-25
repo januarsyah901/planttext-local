@@ -1,0 +1,41 @@
+{
+  "selector": "section:nth-of-type(1)",
+  "dimensions": {
+    "width": 1440,
+    "height": 810
+  },
+  "styles": {
+    "display": "flex",
+    "position": "relative",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "backgroundImage": "url(\"https://beautiful-friend-e3b66d0581.media.strapiapp.com/Waburi_Park4_K_84b43cfec5.png\")",
+    "padding": "0px",
+    "margin": "0px",
+    "zIndex": "auto"
+  },
+  "texts": [
+    {
+      "tag": "h1",
+      "text": "Selamat Datang di",
+      "styles": {
+        "fontSize": "48px",
+        "fontWeight": "500",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Hind, \"Hind Fallback\""
+      }
+    },
+    {
+      "tag": "p",
+      "text": "Website Resmi Desa Gaya Baru",
+      "styles": {
+        "fontSize": "72px",
+        "fontWeight": "700",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "Montserrat, \"Montserrat Fallback\""
+      }
+    }
+  ],
+  "images": [],
+  "classes": "relative h-[60vh] md:h-[90vh] flex items-center bg-cover bg-center transition-all duration-500",
+  "childCount": 2
+}

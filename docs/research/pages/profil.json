@@ -1,0 +1,64 @@
+{
+  "url": "https://gayabaru-desa.com/profil",
+  "title": "Website Resmi Desa Gaya Baru",
+  "sections": [],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "404",
+      "fontSize": "24px",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "h2",
+      "text": "This page could not be found.",
+      "fontSize": "14px",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "h3",
+      "text": "Pemerintah Desa Gaya Baru",
+      "fontSize": "20px",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "h3",
+      "text": "Hubungi Kami",
+      "fontSize": "20px",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "h3",
+      "text": "Kontak Penting",
+      "fontSize": "20px",
+      "color": "rgb(255, 255, 255)"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://gayabaru-desa.com/kabBusel.svg",
+      "alt": "Logo Kabupaten Buton Selatan",
+      "width": 699,
+      "height": 720
+    },
+    {
+      "src": "https://gayabaru-desa.com/kabBusel.svg",
+      "alt": "Logo Kabupaten Buton Selatan",
+      "width": 699,
+      "height": 720
+    },
+    {
+      "src": "https://gayabaru-desa.com/_next/image?url=%2FwhatsApp.webp&w=64&q=75",
+      "alt": "Kontak Kami Melalui WhatsApp",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "src": "https://gayabaru-desa.com/kabBusel.svg",
+      "alt": "Logo Desa Gaya Baru",
+      "width": 699,
+      "height": 720
+    }
+  ],
+  "textContentPreview": "Desa Gaya Baru\nKabupaten Buton Selatan\nHome\nProfil Desa\nInfografis\nBerita\nGaleri\n404\nThis page could not be found.\nPemerintah Desa Gaya Baru\n\nDesa Gaya Baru, Kecamatan Lapandewa\nKabupaten Buton Selatan, Sulawesi Tenggara, 93753\n\nHubungi Kami\n0813-2364-2950\ninfo@desagayabaru.id\nKontak Penting\nSukman/Kepala Desa Gaya Baru\nFara/Sekretaris Desa Gaya Baru\n\n© 2025 Pemerintah Desa Gaya Baru. Powered by KKN-PPM UGM Cahea Busel 2025."
+}

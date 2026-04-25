@@ -1,0 +1,90 @@
+[
+  {
+    "index": 0,
+    "tag": "header",
+    "classes": "bg-gradient-to-r from-cyan-400 via-sky-600",
+    "id": "",
+    "height": 80,
+    "position": "sticky",
+    "zIndex": "50",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "hasBackgroundImage": true
+  },
+  {
+    "index": 1,
+    "tag": "main",
+    "classes": "",
+    "id": "",
+    "height": 2967,
+    "position": "static",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "hasBackgroundImage": false
+  },
+  {
+    "index": 2,
+    "tag": "section",
+    "classes": "relative h-[60vh] md:h-[90vh]",
+    "id": "",
+    "height": 506,
+    "position": "relative",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "hasBackgroundImage": true
+  },
+  {
+    "index": 3,
+    "tag": "section",
+    "classes": "my-16 md:my-24",
+    "id": "",
+    "height": 829,
+    "position": "static",
+    "zIndex": "auto",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "hasBackgroundImage": false
+  },
+  {
+    "index": 4,
+    "tag": "section",
+    "classes": "py-16 md:py-20 bg-sky-50",
+    "id": "",
+    "height": 418,
+    "position": "static",
+    "zIndex": "auto",
+    "backgroundColor": "oklch(0.977 0.013 236.62)",
+    "hasBackgroundImage": false
+  },
+  {
+    "index": 5,
+    "tag": "section",
+    "classes": "py-16 md:py-20 bg-sky-50",
+    "id": "",
+    "height": 512,
+    "position": "static",
+    "zIndex": "auto",
+    "backgroundColor": "oklch(0.977 0.013 236.62)",
+    "hasBackgroundImage": false
+  },
+  {
+    "index": 6,
+    "tag": "section",
+    "classes": "py-16 md:py-20 bg-sky-50",
+    "id": "",
+    "height": 573,
+    "position": "static",
+    "zIndex": "auto",
+    "backgroundColor": "oklch(0.977 0.013 236.62)",
+    "hasBackgroundImage": false
+  },
+  {
+    "index": 7,
+    "tag": "footer",
+    "classes": "bg-sky-900 text-slate-300",
+    "id": "",
+    "height": 768,
+    "position": "static",
+    "zIndex": "auto",
+    "backgroundColor": "oklch(0.391 0.09 240.876)",
+    "hasBackgroundImage": false
+  }
+]
