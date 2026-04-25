@@ -18,9 +18,9 @@ import {
   Maximize2
 } from 'lucide-react';
 import { 
+  Group as PanelGroup,
   Panel, 
-  PanelGroup, 
-  PanelResizeHandle 
+  Separator as PanelResizeHandle 
 } from 'react-resizable-panels';
 import { AppSidebar } from '@/components/AppSidebar';
 import { cn } from '@/lib/utils';
@@ -147,7 +147,7 @@ export default function Home() {
 
         {/* Workspace Panels */}
         <div className="flex-1 overflow-hidden">
-          <PanelGroup direction="horizontal">
+          <PanelGroup orientation="horizontal">
             {/* Editor Panel */}
             <Panel defaultSize={40} minSize={20}>
               <div className="h-full relative group">
